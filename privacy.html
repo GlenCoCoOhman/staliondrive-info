@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy policy for StalionDrive Google Drive access.">
+  <title>Privacy Policy — StalionDrive</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.6; }
+    body { max-width: 760px; margin: 0 auto; padding: 3rem 1.25rem; }
+    h1 { margin-bottom: .25rem; }
+    .updated { color: #777; margin-top: 0; }
+    a { color: #2878c8; }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="index.html">← StalionDrive home</a></p>
+    <h1>StalionDrive Privacy Policy</h1>
+    <p class="updated">Last updated: December 14, 2026</p>
+
+    <h2>Scope</h2>
+    <p>StalionDrive is a private, single-user upload utility. This policy explains how it accesses and handles Google user data when connecting to the operator’s Google Drive account.</p>
+
+    <h2>Google data accessed</h2>
+    <p>StalionDrive uses the Google Drive API to create folders and files, upload file content, list and read file metadata, read content hashes for integrity verification, and resolve name conflicts. The OAuth grant technically permits access to files in the connected Google Drive account. StalionDrive is configured to operate only within its dedicated upload inbox and does not intentionally inspect, download, modify or delete unrelated Drive content.</p>
+
+    <h2>How data is used</h2>
+    <p>Google Drive data is used solely to perform one-way uploads, verify that remote content matches the queued local file, avoid unintended overwrites, retry failed transfers and report service health. Google user data is not used for advertising, profiling, analytics or training.</p>
+
+    <h2>Local storage and logs</h2>
+    <p>Files remain in the private local upload queue until a matching remote copy has been verified. OAuth credentials and configuration are stored only on the operator’s private server with restricted file permissions. Operational logs may contain file names, timestamps, sizes, content hashes and transfer results, but do not contain file contents or OAuth tokens.</p>
+
+    <h2>Sharing and disclosure</h2>
+    <p>StalionDrive does not sell, rent or share Google user data. Data is transmitted only between the operator’s server and Google Drive as required to provide the upload function. No independent third-party analytics or advertising services are used.</p>
+
+    <h2>Retention and deletion</h2>
+    <p>A local queue copy is removed only after remote content verification succeeds. Failed transfers remain local for retry. Remote files remain in the operator’s Google Drive until the operator deletes them. Operational logs are retained locally and rotated for maintenance and troubleshooting.</p>
+
+    <h2>Security</h2>
+    <p>StalionDrive uses encrypted HTTPS connections to Google APIs, restricted local credential permissions, conflict-safe uploads and post-transfer integrity checks. No system can guarantee absolute security, but access is limited to the operator and the minimum operational components.</p>
+
+    <h2>Revoking access</h2>
+    <p>The operator can revoke StalionDrive’s access at any time from the Google Account security settings under third-party connections. Revocation prevents further Drive API access. Local queued files remain local if authentication fails.</p>
+
+    <h2>Contact</h2>
+    <p>Privacy questions may be submitted through the project’s <a href="https://github.com/GlenCoCoOhman/staliondrive-info/issues">public issue tracker</a>. Do not include credentials, private file names or document content.</p>
+  </main>
+</body>
+</html>

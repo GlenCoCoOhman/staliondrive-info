@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Information about StalionDrive, a private one-way Google Drive upload utility.">
+  <title>StalionDrive</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.6; }
+    body { max-width: 760px; margin: 0 auto; padding: 3rem 1.25rem; }
+    h1 { margin-bottom: .25rem; }
+    .tagline { color: #777; margin-top: 0; }
+    a { color: #2878c8; }
+    footer { border-top: 1px solid #8885; margin-top: 3rem; padding-top: 1rem; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>StalionDrive</h1>
+    <p class="tagline">A private, one-way Google Drive upload utility</p>
+
+    <p>StalionDrive is a personal server utility operated for a single user. It is not a public file-sharing service and does not offer user registration.</p>
+
+    <h2>What it does</h2>
+    <p>Files placed in a designated local inbox are uploaded to a dedicated folder in the operator’s Google Drive. StalionDrive verifies the uploaded content before removing the local queue copy. Failed transfers are retained locally and retried. Remote changes are never mirrored back to the local inbox.</p>
+
+    <h2>Data safety</h2>
+    <p>Uploads use conflict-safe names and content verification. StalionDrive does not intentionally access Drive content outside its dedicated inbox, despite the Google OAuth permission being technically broader.</p>
+
+    <h2>Privacy</h2>
+    <p>Read the <a href="privacy.html">StalionDrive Privacy Policy</a> for details about Google Drive access, local storage, logging, retention and revocation.</p>
+  </main>
+  <footer>
+    <p>Support and privacy questions may be submitted through the repository’s <a href="https://github.com/GlenCoCoOhman/staliondrive-info/issues">public issue tracker</a>. Do not include private file names, credentials or personal documents in an issue.</p>
+  </footer>
+</body>
+</html>
